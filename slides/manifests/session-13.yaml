@@ -1,0 +1,36 @@
+# Session 13 manifest — edit freely; audit.py will not overwrite this file.
+# sequence is the order of the final deck. For each Penn deck:
+#   drop:    pages to remove (page 1 = Penn title, replaced by VU divider)
+#   review:  flagged pages kept for now; look at them, then move to drop/replace or delete from list
+#   replace: {page: "vu/file.pdf#N"} swaps a Penn page for page N of your own slide PDF
+# frames: roles from the generated VU slides (title, agenda, logistics, quiz, topic_a, break,
+#         topic_b, synthesis, next)
+session: 13
+date: '2027-04-14'
+theme: 'Frontiers: Space & Security'
+frames: out/frames/session-13-2027-04-14-frames.pdf
+sequence:
+- frames:
+  - title
+  - agenda
+  - logistics
+  - quiz
+  - topic_a
+- deck: penn/spatial-computing.pdf
+  drop:
+  - 1
+  review: []
+  replace: {}
+  missing: true
+- frames:
+  - break
+  - topic_b
+- deck: penn/usable-security.pdf
+  drop:
+  - 1
+  review: []
+  replace: {}
+  missing: true
+- frames:
+  - synthesis
+  - next

@@ -1,0 +1,58 @@
+# Approach tree for the worked example, condensed from the course's Mobi research canvas.
+# Rendered on the website (Representations page) and in the Session 1 lecture slides.
+# Students can copy this file's structure for their own trees.
+paper: "Human Computation Tasks with Global Constraints"
+authors: "Zhang, Law, Miller, Gajos, Parkes & Horvitz"
+venue: "CHI 2012"
+system: "Mobi"
+
+field: "HCI researchers care about interaction beyond the individual"
+problem_class: "Crowd tasks whose solution must satisfy a set of global requirements"
+desired_outcome: "Crowds tackle complex tasks with global requirements more effectively"
+
+farther:
+  label: "Use AI technologies"
+  approaches:
+    - approach: "Automated planners and recommenders that optimize over a database of places"
+      obstacle: "Vague preferences (“cool artsy things”) and soft considerations are hard to state formally"
+    - approach: "Mixed-initiative interfaces: one user co-plans with an AI assistant"
+      obstacle: "One dedicated person holds the goals and does the work; many people's local knowledge can't be pooled"
+
+closer:
+  label: "Use crowdsourcing & human computation"
+  approaches:
+    - approach: "Divide-and-conquer workflows"
+      obstacle: "The parts are interdependent, so the task can't easily be decomposed"
+    - approach: "Wikipedia & groupware"
+      obstacle: "No dedicated volunteers to generate guidance"
+    - approach: "Iterative tasks & design patterns"
+      obstacle: "Iteration alone doesn't steer problem solving"
+    - approach: "Crowds for planning tasks"
+      obstacle: "Don't handle global constraints"
+
+new_understanding: "How to solve interdependent tasks collaboratively with brief, transient workers and no dedicated volunteers"
+research_question: "How can we coordinate crowd workers to tackle complex tasks that require satisfying a set of global requirements?"
+
+conceptual:
+  approach: "Crowdware: one shared workspace where workers contribute opportunistically, while the system indirectly coordinates them toward the global constraints"
+  theories:
+    - "Opportunistic planning: people jump between high- and low-level goals (Hayes-Roth 1979)"
+    - "Groupware: collaborating within a shared context (Ellis 1999; Stefik 1987)"
+  argument: "Lets people plan the way they naturally do while system guidance keeps the work moving toward the constraints"
+  contribution: "Crowds can work in one collaborative interface, less controlled but still structured, rather than as computational units"
+
+technical:
+  need: "A way for the system to steer contributions toward resolving global constraints"
+  approaches:
+    - approach: "Automated constraint checking"
+      obstacle: "A computer can't tell whether rich natural-language constraints are met, and checking alone doesn't say what to do next"
+    - approach: "Crowd votes on whether constraints are met"
+      obstacle: "Brief workers won't grasp the whole plan; votes add cost and say what's wrong, not what to do"
+  approach: "Worker-supplied category tags + automated checking + templated messages = actionable feedback (todo items)"
+  argument: "People supply the meaning; the machine counts, explains violations and suggests the next action, covering a large subset of constraints"
+  realizes: "Todo items coordinate indirectly: workers still choose what to do, but are drawn to what still needs work"
+
+implementation:
+  practical_problem: "Crowdsourced day-trip itineraries, e.g. “exactly one lunch, at least 2 #artsy things, 9am–6pm”"
+  system: "Shared brainstream + itinerary; requesters state count/duration constraints over free-form tags; todo items regenerate after every edit"
+  findings: "With todo items, constraints were met in about half as many HITs (Study 1); real travelers rated the plans useful (Study 2)"

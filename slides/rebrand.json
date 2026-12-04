@@ -1,0 +1,46 @@
+{
+ "replace": {
+  "CIS 7000: HCI Foundations & Frontiers": "CS 8395-04: Theories & Frontiers of HCI",
+  "HCI Foundations & Frontiers": "Theories & Frontiers of HCI",
+  "CIS 7000": "CS 8395-04",
+  "CIS7000": "CS 8395-04",
+  "University of Pennsylvania": "Vanderbilt University",
+  "UPenn": "Vanderbilt",
+  "Penn Engineering": "Vanderbilt Engineering",
+  "Andrew Head": "Ryan Louie",
+  "Canvas": "Brightspace",
+  "Spring 2026": "Spring 2027",
+  "Tuesday/Thursday": "Wednesday",
+  "Tues/Thurs": "Wednesday"
+ },
+ "flag": [
+  {
+   "kind": "branding",
+   "pattern": "\\bpenn\\b|upenn|university of pennsylvania|\\bseas\\b|penn engineering"
+  },
+  {
+   "kind": "course",
+   "pattern": "cis ?7000|cis ?4120|\\b4120\\b"
+  },
+  {
+   "kind": "people",
+   "pattern": "andrew head|dana[eé] metaxa|metaxa|jeff tao|ro encarnaci[oó]n|\\bAH\\b"
+  },
+  {
+   "kind": "logistics",
+   "pattern": "canvas|towne|office hours|quiz \\d|final exam|due (today|tonight|tomorrow)|commentar(y|ies) due|attendance|grading|syllabus"
+  },
+  {
+   "kind": "schedule",
+   "pattern": "\\b(tues|tuesday|thurs|thursday)\\b|\\b(1|2|3|4)/\\d{1,2}\\b|spring 2026|\\b2026\\b"
+  },
+  {
+   "kind": "guest",
+   "pattern": "guest (speaker|lecture)|talie massachi|violet whitney|mike hicks"
+  },
+  {
+   "kind": "local",
+   "pattern": "philadelphia|philly|hci lab @ penn|pennhci"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+# Rules for adapting Penn CIS 7000 slides to Vanderbilt CS 8395-04.
+# Used by audit.py (flags), rebrand_pptx.py and keynote_rebrand.js (replacements).
+
+# Plain-text replacements applied inside editable decks (.pptx / Keynote).
+# Order matters: longer, more specific strings first.
+replace:
+  "CIS 7000: HCI Foundations & Frontiers": "CS 8395-04: Theories & Frontiers of HCI"
+  "HCI Foundations & Frontiers": "Theories & Frontiers of HCI"
+  "CIS 7000": "CS 8395-04"
+  "CIS7000": "CS 8395-04"
+  "University of Pennsylvania": "Vanderbilt University"
+  "UPenn": "Vanderbilt"
+  "Penn Engineering": "Vanderbilt Engineering"
+  "Andrew Head": "Ryan Louie"
+  "Canvas": "Brightspace"
+  "Spring 2026": "Spring 2027"
+  "Tuesday/Thursday": "Wednesday"
+  "Tues/Thurs": "Wednesday"
+
+# Patterns (case-insensitive regex) that mark a slide as Penn-specific.
+# A flagged slide needs a human decision: keep (after text replace), drop, or swap.
+# `kind` groups the reason so the report reads quickly.
+flag:
+  - {kind: branding,  pattern: '\bpenn\b|upenn|university of pennsylvania|\bseas\b|penn engineering'}
+  - {kind: course,    pattern: 'cis ?7000|cis ?4120|\b4120\b'}
+  - {kind: people,    pattern: 'andrew head|dana[eé] metaxa|metaxa|jeff tao|ro encarnaci[oó]n|\bAH\b'}
+  - {kind: logistics, pattern: 'canvas|towne|office hours|quiz \d|final exam|due (today|tonight|tomorrow)|commentar(y|ies) due|attendance|grading|syllabus'}
+  - {kind: schedule,  pattern: '\b(tues|tuesday|thurs|thursday)\b|\b(1|2|3|4)/\d{1,2}\b|spring 2026|\b2026\b'}
+  - {kind: guest,     pattern: 'guest (speaker|lecture)|talie massachi|violet whitney|mike hicks'}
+  - {kind: local,     pattern: 'philadelphia|philly|hci lab @ penn|pennhci'}
+
+# Default action per flag kind when assemble.py builds a deck and the
+# session manifest doesn't say otherwise:  keep | drop | review
+default_action:
+  branding: review
+  course: review
+  people: review
+  logistics: drop       # replaced by the generated VU logistics slide
+  schedule: review
+  guest: review
+  local: review

@@ -1,0 +1,40 @@
+# Session 1 manifest — edit freely; audit.py will not overwrite this file.
+# sequence is the order of the final deck. For each Penn deck:
+#   drop:    pages to remove (page 1 = Penn title, replaced by VU divider)
+#   review:  flagged pages kept for now; look at them, then move to drop/replace or delete from list
+#   replace: {page: "vu/file.pdf#N"} swaps a Penn page for page N of your own slide PDF
+# frames: roles from the generated VU slides (title, agenda, logistics, quiz, topic_a, break,
+#         topic_b, synthesis, next)
+session: 1
+date: '2027-01-13'
+theme: Computing Beyond the Desktop + How to Read HCI
+frames: out/frames/session-01-2027-01-13-frames.pdf
+sequence:
+- frames:
+  - title
+  - agenda
+  - logistics
+  - topic_a
+- deck: penn/1-15-ubicomp.pdf
+  drop:
+  - 1
+  review: []
+  replace: {}
+  missing: true
+- deck: penn/1-20-input-output.pdf
+  drop:
+  - 1
+  review: []
+  replace: {}
+  missing: true
+- frames:
+  - break
+  - topic_b
+- deck: vu/schemas-and-representations.pdf
+  drop:
+  - 1
+  review: []
+  replace: {}
+- frames:
+  - synthesis
+  - next

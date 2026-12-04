@@ -1,0 +1,6 @@
+__pycache__/
+site/public/
+slides/out/
+slides/source/penn/
+*.pyc
+.DS_Store

@@ -1,0 +1,319 @@
+# =====================================================================
+# CS 8395-04 Special Topics: Theories & Frontiers of HCI (Spring 2027)
+# Single source of truth for the website AND the per-session slide decks.
+# Edit this file, then run:   python site/build.py      (website)
+#                             python slides/tools/session_slides.py   (VU title/agenda/break slides)
+# Anything marked TODO is a placeholder for you to fill in.
+# =====================================================================
+
+course:
+  code: "CS 8395-04"
+  title: "Theories & Frontiers of HCI"
+  term: "Spring 2027"
+  university: "Vanderbilt University"
+  meeting: "Wednesdays, TODO time (3 hours, with a break)"
+  room: "TODO room"
+  lms_name: "Brightspace"
+  lms_url: "https://brightspace.vanderbilt.edu/d2l/home/692769"
+  final_exam: "TBD — during the final exam period (Apr 28 – May 6, 2027)"
+  instructors:
+    - name: "Ryan Louie"
+      email: "TODO@vanderbilt.edu"
+  staff: []          # e.g. - {name: "TA Name", role: "TA", email: "..."}
+  office_hours: "By appointment, via email"
+  description: >-
+    A graduate seminar on the major theories of human-computer interaction
+    and how they connect to work at the frontier of the field today. Topics
+    span design, social computing, ubiquitous computing, cognition, and
+    human-centered AI, along with application areas such as accessibility,
+    mental health, education, visualization, and spatial computing. The
+    course emphasizes conceptual understanding rather than implementation.
+    It is intended for PhD students and advanced master's and undergraduate
+    students; programming is not required.
+  format: >-
+    We meet once a week for three hours. Each session pairs two related
+    topics: a short opener (and quiz on quiz days), then Topic A
+    (lecture + discussion of its readings), a 15-minute break, then Topic B,
+    and a closing synthesis connecting the two.
+  acknowledgement: >-
+    This course is adapted, with gratitude, from CIS 7000: HCI Foundations &
+    Frontiers at the University of Pennsylvania, taught by Andrew Head and
+    Danaé Metaxa (Spring 2026).
+  acknowledgement_url: "https://www.pennhci.com/cis7000-sp26/"
+
+# One palette shared by the website and the slides, sampled from the Penn deck.
+brand:
+  bg:        "#55667C"   # slate blue-gray: background of EVERY slide (RGB 85, 102, 124)
+  title:     "#FFFFFF"   # content-slide titles and body text
+  highlight: "#DCEFFD"   # pale blue: section-divider titles, bold emphasis
+  shape:     "#ACACB3"   # cool gray: diagram shapes (e.g. the diamonds)
+  title_font: "Gill Sans"        # titles (bold)
+  body_font:  "Gill Sans Light"  # body text
+  # website
+  primary: "#55667C"
+  dark:    "#3E4B5D"
+  light:   "#EEF5FC"
+  accent:  "#ACACB3"
+
+# Session run-of-show used on the website and on generated agenda slides.
+# Minutes from the start of class.
+session_template:
+  - {at: 0,   len: 15, label: "Opener: announcements, quiz on quiz days"}
+  - {at: 15,  len: 70, label: "Topic A: lecture + reading discussion"}
+  - {at: 85,  len: 15, label: "Break"}
+  - {at: 100, len: 65, label: "Topic B: lecture + reading discussion"}
+  - {at: 165, len: 15, label: "Synthesis + preview of next week"}
+
+grading:
+  - {item: "Reading representations", weight: 30, note: "One representation per reading: a commentary, an approach tree, or a SPHERE card (each reading says which). Graded ✓−, ✓, ✓+ (B, A, A+); your four lowest are dropped."}
+  - {item: "Quizzes", weight: 40, note: "Four closed-note, in-class quizzes (10% each) at the start of class."}
+  - {item: "Final exam", weight: 20, note: "In person, closed notes, cumulative. Held during the final exam period."}
+  - {item: "Presentation", weight: 5, note: "A 5–10 minute talk on an HCI topic of your choice in the final session."}
+  - {item: "Participation", weight: 5, note: "Productive contribution to discussion."}
+
+policies:
+  - title: "Reading representations"
+    body: >-
+      For each reading you make one representation of its contribution:
+      a commentary, an approach tree, or a SPHERE evaluation card. The schedule
+      says which one, and the Representations page explains each. Submit it on
+      Brightspace by 11:59 PM on the Tuesday before class.
+      Late commentaries are not accepted. You may skip four readings for any
+      reason; those count as your four dropped grades.
+  - title: "Attendance"
+    body: >-
+      Attendance and active participation are expected; sessions are not
+      recorded. Because we meet once a week, each session counts double: you
+      may miss one session without penalty. Arriving after class starts or
+      not engaging counts against attendance credit. If you have extenuating
+      circumstances, email the instructor.
+  - title: "Quiz coverage"
+    body: >-
+      Each quiz covers the sessions since the previous quiz, up to but not
+      including the quiz day itself.
+  - title: "Generative AI"
+    body: >-
+      Commentaries must reflect your own reading and reasoning, so do not use
+      generative AI to read papers for you or to write your commentaries. AI is
+      fine as a study aid (for example, generating practice quiz questions).
+      Ask the instructor about any other use.
+  - title: "Accommodations"
+    body: >-
+      If you need accommodations, please contact Student Access Services and
+      let the instructor know as early in the semester as possible.
+
+# ---------------------------------------------------------------------
+# SCHEDULE — one entry per Wednesday.
+# Each topic keeps a pointer to the Penn deck it adapts (penn_slides), so
+# the slide tools can find the source deck for each half of a session.
+# Reading links point to Brightspace once you upload the PDFs; until then
+# the site adds a Google Scholar search link from the title.
+# ---------------------------------------------------------------------
+sessions:
+  - date: 2027-01-13
+    theme: "Computing Beyond the Desktop + How to Read HCI"
+    synthesis: "Sketch an approach tree for Tangible Bits. What is its class of problems, and which obstacles does it get around?"
+    notes: "First day: nothing due. We discuss Weiser and Ishii in class, then build an approach tree for Mobi together. Your first approach tree (BeWell) is due next Tuesday."
+    topics:
+      - title: "Welcome: Ubicomp → Input & Output"
+        penn_slides: ["1-15-ubicomp.pdf", "1-20-input-output.pdf"]
+        commentary: false
+        readings:
+          - {title: "The Computer for the 21st Century", authors: "Mark Weiser", venue: "Scientific American, 1991", schema: commentary}
+          - {title: "Tangible Bits: Towards Seamless Interfaces Between People, Bits and Atoms", authors: "Hiroshi Ishii, Brygg Ullmer", venue: "CHI 1997", schema: commentary}
+      - title: "Schemas & Representations for HCI Contributions"
+        vu_slides: "schemas-and-representations.pdf"
+        commentary: false
+        readings:
+          - {title: "Research Contributions in Human-Computer Interaction", authors: "Jacob O. Wobbrock, Julie A. Kientz", venue: "Interactions, 2016", schema: commentary}
+          - {title: "Human Computation Tasks with Global Constraints", authors: "Haoqi Zhang, Edith Law, Robert C. Miller, Krzysztof Z. Gajos, David C. Parkes, Eric Horvitz", venue: "CHI 2012", schema: approach-tree, note: "Worked example: we build its approach tree together in class"}
+
+  - date: 2027-01-20
+    theme: "Sensing People"
+    topics:
+      - title: "Activity Sensing"
+        penn_slides: "1-22-activity-sensing.pdf"
+        readings:
+          - {title: "BeWell: A Smartphone Application to Monitor, Model and Promote Wellbeing", authors: "Nicholas D. Lane et al.", venue: "Pervasive Health 2012", schema: approach-tree}
+          - {title: "Privacy as Contextual Integrity", authors: "Helen Nissenbaum", venue: "Washington Law Review, 2004", schema: commentary}
+      - title: "Mental Health Tech"
+        penn_slides: "3-17-mental-health.pdf"
+        guest: "Optional guest speaker — TODO"
+        readings:
+          - {title: "Experimental Evidence of Massive-Scale Emotional Contagion Through Social Networks", authors: "Adam D. I. Kramer, Jamie E. Guillory, Jeffrey T. Hancock", venue: "PNAS 2014", schema: commentary}
+          - {title: "StudentLife: Assessing Mental Health, Academic Performance and Behavioral Trends of College Students using Smartphones", authors: "Rui Wang et al.", venue: "UbiComp 2014", schema: commentary}
+
+  - date: 2027-01-27
+    theme: "Design I: How Designers Think"
+    notes: "Synthesis block: introducing SPHERE evaluation cards, which you'll need for next week's Bylinskii et al. reading."
+    topics:
+      - title: "Design Cognition"
+        penn_slides: "1-27-design-cognition.pdf"
+        readings:
+          - {title: "The Design of Everyday Things (Chapter 2)", authors: "Don Norman", venue: "2013", schema: commentary}
+      - title: "Design Process"
+        penn_slides: "1-29-design-process.pdf"
+        readings:
+          - {title: "Deconstructing Community-Based Collaborative Design: Towards More Equitable Participatory Design Engagements", authors: "Christina Harrington, Sheena Erete, Anne Marie Piper", venue: "CSCW 2019", schema: commentary}
+          - {title: "The Promise of Empathy: Design, Disability, and Knowing the 'Other'", authors: "Cynthia L. Bennett, Daniela K. Rosner", venue: "CHI 2019", schema: commentary}
+          - {title: "SPHERE: An Evaluation Card for Human-AI Systems", authors: "Qianou Ma, Dora Zhao, Xinran Zhao, Chenglei Si, Chenyang Yang, Ryan Louie, Ehud Reiter, Diyi Yang, Tongshuang Wu", venue: "arXiv 2504.07971, 2025", link: "https://sphere-eval.github.io/", schema: none, note: "Skim the card and a few annotated papers; no commentary"}
+
+  - date: 2027-02-03
+    theme: "Design II: Tools for Making"
+    quiz: "Quiz 1"
+    topics:
+      - title: "Design Tools"
+        penn_slides: "2-3-design-tools.pdf"
+        readings:
+          - {title: "The Reflective Practitioner (Chapter 3)", authors: "Donald Schön", venue: "1983", note: "Chapter 2 optional", schema: commentary}
+          - {title: "Learning Visual Importance for Graphic Designs and Data Visualizations", authors: "Zoya Bylinskii et al.", venue: "UIST 2017", schema: sphere}
+      - title: "Content Creation"
+        penn_slides: "2-24-content-creation.pdf"
+        readings:
+          - {title: "Design Principles for Visual Communication", authors: "Maneesh Agrawala, Wilmot Li, Floraine Berthouzoz", venue: "Communications of the ACM, 2011", schema: commentary}
+
+  - date: 2027-02-10
+    theme: "Social Computing"
+    topics:
+      - title: "Social Media"
+        penn_slides: "2-5-social-media.pdf"
+        readings:
+          - {title: "Beyond Being There", authors: "Jim Hollan, Scott Stornetta", venue: "CHI 1992", schema: commentary}
+          - {title: "Groupware and Social Dynamics: Eight Challenges for Developers", authors: "Jonathan Grudin", venue: "Communications of the ACM, 1994", schema: commentary}
+      - title: "Collaboration"
+        penn_slides: "2-10-collaboration.pdf"
+        readings:
+          - {title: "Distance Matters", authors: "Gary Olson, Judith Olson", venue: "Human-Computer Interaction, 2000", schema: commentary}
+
+  - date: 2027-02-17
+    theme: "Technology, Values & Society"
+    topics:
+      - title: "Society"
+        penn_slides: "2-12-society.pdf"
+        readings:
+          - {title: "Feminist HCI: Taking Stock and Outlining an Agenda for Design", authors: "Shaowen Bardzell", venue: "CHI 2010", schema: commentary}
+          - {title: "Embedding Democratic Values into Social Media AIs via Societal Objective Functions", authors: "Chenyan Jia, Michelle S. Lam, Minh Chau Mai, Jeffrey T. Hancock, Michael S. Bernstein", venue: "CSCW 2024", schema: sphere}
+      - title: "Critical Computing"
+        penn_slides: "4-2-critical-computing.pdf"
+        readings:
+          - {title: "What is \"Critical\" about Critical Design?", authors: "Jeffrey Bardzell, Shaowen Bardzell", venue: "CHI 2013", schema: commentary}
+          - {title: "Postcolonial Computing: A Lens on Design and Development", authors: "Lilly Irani, Janet Vertesi, Paul Dourish, Kavita Philip, Rebecca E. Grinter", venue: "CHI 2010", schema: commentary}
+
+  - date: 2027-02-24
+    theme: "Ways of Knowing"
+    quiz: "Quiz 2"
+    topics:
+      - title: "Methodology"
+        penn_slides: "3-5-methodology.pdf"
+        readings:
+          - {title: "The Sciences of the Artificial (Chapter 5: The Science of Design)", authors: "Herbert A. Simon", venue: "MIT Press, 1969", schema: commentary}
+          - {title: "Ways of Knowing in HCI", authors: "Judith S. Olson, Wendy A. Kellogg (eds.)", venue: "Springer, 2014", schema: commentary}
+      - title: "Cognitive Models"
+        penn_slides: "3-3-cognitive-models.pdf"
+        readings:
+          - {title: "The Humane Interface (Chapter 4)", authors: "Jef Raskin", venue: "2000", schema: commentary}
+          - {title: "Generative Agents: Interactive Simulacra of Human Behavior", authors: "Joon Sung Park et al.", venue: "UIST 2023", schema: sphere}
+
+  - date: 2027-03-03
+    theme: "Human-Centered AI"
+    topics:
+      - title: "Human-Centered AI"
+        penn_slides: "2-17-human-centered-ai.pdf"
+        readings:
+          - {title: "Direct Manipulation vs. Interface Agents", authors: "Ben Shneiderman, Pattie Maes", venue: "Interactions, 1997", schema: commentary}
+          - {title: "Why Johnny Can't Prompt: How Non-AI Experts Try (and Fail) to Design LLM Prompts", authors: "J.D. Zamfirescu-Pereira, Richmond Wong, Bjoern Hartmann, Qian Yang", venue: "CHI 2023", schema: commentary}
+      - title: "Programming & Toolkits"
+        penn_slides: "2-19-programming-and-toolkits.pdf"
+        readings:
+          - {title: "Tea: A High-Level Language and Runtime System for Automating Statistical Analysis", authors: "Eunice Jun et al.", venue: "UIST 2019", schema: approach-tree}
+          - {title: "Jury Learning: Integrating Dissenting Voices into Machine Learning Models", authors: "Mitchell L. Gordon et al.", venue: "CHI 2022", schema: sphere}
+
+  - date: 2027-03-10
+    theme: "Seeing with Data"
+    topics:
+      - title: "Visualization"
+        penn_slides: "2-26-visualization.pdf"
+        readings:
+          - {title: "A Bayesian Cognition Approach to Improve Data Visualization", authors: "Yea-Seul Kim, Logan A. Walls, Peter Krafft, Jessica Hullman", venue: "CHI 2019", schema: commentary}
+          - {title: "Four Experiments on the Perception of Bar Charts", authors: "Justin Talbot, Vidya Setlur, Anushka Anand", venue: "IEEE TVCG, 2014", schema: commentary}
+      - title: "Data + HCI"
+        penn_slides: "data-hci.pdf"   # Penn posted this one after class; supply your own
+        readings:
+          - {title: "Interactive Dynamics for Visual Analysis", authors: "Jeffrey Heer, Ben Shneiderman", venue: "Communications of the ACM, 2012", schema: commentary}
+          - {title: "Wrangler: Interactive Visual Specification of Data Transformation Scripts", authors: "Sean Kandel, Andreas Paepcke, Joseph Hellerstein, Jeffrey Heer", venue: "CHI 2011", schema: approach-tree}
+
+  - date: 2027-03-17
+    no_class: "Spring break (Mar 13–21) — no class"
+
+  - date: 2027-03-24
+    theme: "Designing for Everyone"
+    quiz: "Quiz 3"
+    topics:
+      - title: "Accessibility"
+        penn_slides: "3-19-accessibility.pdf"
+        readings:
+          - {title: "Ability-Based Design: Concept, Principles and Examples", authors: "Jacob O. Wobbrock et al.", venue: "ACM TACCESS, 2011", schema: commentary}
+          - {title: "GenAssist: Making Image Generation Accessible", authors: "Mina Huh, Yi-Hao Peng, Amy Pavel", venue: "UIST 2023", schema: sphere}
+      - title: "ICT4D"
+        penn_slides: "3-24-ict4d.pdf"
+        readings:
+          - {title: "Designing Mobile Interfaces for Novice and Low-Literacy Users", authors: "Indrani Medhi et al.", venue: "TOCHI, 2011", schema: commentary}
+          - {title: "'Yours is Better!': Participant Response Bias in HCI", authors: "Nicola Dell et al.", venue: "CHI 2012", schema: commentary}
+
+  - date: 2027-03-31
+    theme: "Accountability: Audits & Policy"
+    topics:
+      - title: "AI Auditing"
+        penn_slides: "3-26-ai-auditing.pdf"
+        readings:
+          - {title: "Auditing Algorithms: Research Methods for Detecting Discrimination on Internet Platforms", authors: "Christian Sandvig, Kevin Hamilton, Karrie Karahalios, Cedric Langbort", venue: "ICA Preconference, 2014", schema: commentary}
+          - {title: "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification", authors: "Joy Buolamwini, Timnit Gebru", venue: "FAT* 2018", schema: commentary}
+      - title: "Tech & Policy"
+        penn_slides: "tech-policy.pdf"   # Penn posted after class; supply your own
+        guest: "Optional guest speaker — TODO"
+        readings:
+          - {title: "The Policy Knot: Re-integrating Policy, Practice and Design in CSCW Studies of Social Computing", authors: "Steven J. Jackson, Tarleton Gillespie, Sandy Payette", venue: "CSCW 2014", schema: commentary}
+          - {title: "The Future of HCI-Policy Collaboration", authors: "Qian Yang et al.", venue: "CHI 2024", schema: commentary}
+
+  - date: 2027-04-07
+    theme: "Learning & Thinking"
+    topics:
+      - title: "Ed Tech"
+        penn_slides: "3-31-ed-tech.pdf"
+        readings:
+          - {title: "Cognitive Tutors: Lessons Learned", authors: "J.R. Anderson, A.T. Corbett, K.R. Koedinger, R. Pelletier", venue: "Journal of the Learning Sciences, 1995", schema: commentary}
+          - {title: "Oak Story: Improving Learner Outcomes with LLM-Mediated Interactive Narratives", authors: "Alan Y. Cheng et al.", venue: "UIST 2025", schema: sphere}
+      - title: "Tools for Thought"
+        penn_slides: "4-7-tools-for-thought.pdf"
+        readings:
+          - {title: "Personal Dynamic Media", authors: "Alan Kay, Adele Goldberg", venue: "Computer, 1977", schema: approach-tree}
+          - {title: "AI, Help Me Think—but for Myself: Assisting People in Complex Decision-Making by Providing Different Kinds of Cognitive Support", authors: "Leon Reicherts et al.", venue: "CHI 2025", schema: sphere}
+
+  - date: 2027-04-14
+    theme: "Frontiers: Space & Security"
+    quiz: "Quiz 4"
+    topics:
+      - title: "Spatial Computing"
+        penn_slides: "spatial-computing.pdf"   # Penn posted after class; supply your own
+        guest: "Optional guest speaker — TODO"
+        readings:
+          - {title: "A Brief Rant on the Future of Interaction Design", authors: "Bret Victor", venue: "2011", link: "https://worrydream.com/ABriefRantOnTheFutureOfInteractionDesign/", schema: commentary}
+          - {title: "What is Spatial UX?", authors: "Violet Whitney", venue: "Spatial Pixel", link: "https://medium.spatialpixel.com/what-is-spatial-ux-dd10ba498bc5", schema: commentary}
+      - title: "Usable Security"
+        penn_slides: "usable-security.pdf"   # Penn posted after class; supply your own
+        guest: "Optional guest speaker — TODO"
+        readings:
+          - {title: "A Two-Decade Retrospective Analysis of a University's Vulnerability to Attacks Exploiting Reused Passwords", authors: "Alexandra Nisenoff et al.", venue: "USENIX Security 2023", schema: commentary}
+          - {title: "Do Users' Perceptions of Password Security Match Reality?", authors: "Blase Ur et al.", venue: "CHI 2016", schema: commentary}
+
+  - date: 2027-04-21
+    theme: "Student Presentations & Wrap-Up"
+    notes: "Last class meeting. Presentations are 5–10 minutes each. No readings."
+    topics:
+      - title: "Student Presentations"
+        readings: []
+      - title: "Course Synthesis: Theories → Frontiers"
+        readings: []
+
+  - date: 2027-04-28
+    no_class: "Final exam period (Apr 28 – May 6). Final exam date, time and room TBD."
