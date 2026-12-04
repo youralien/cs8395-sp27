@@ -11,14 +11,14 @@ course:
   title: "Theories & Frontiers of HCI"
   term: "Spring 2027"
   university: "Vanderbilt University"
-  meeting: "Wednesdays, TODO time (3 hours, with a break)"
-  room: "TODO room"
+  meeting: "Wednesdays, 4p - 7p (3 hours, with a break)"
+  room: "TBD"
   lms_name: "Brightspace"
   lms_url: "https://brightspace.vanderbilt.edu/d2l/home/692769"
   final_exam: "TBD — during the final exam period (Apr 28 – May 6, 2027)"
   instructors:
     - name: "Ryan Louie"
-      email: "TODO@vanderbilt.edu"
+      email: "ryan.louie@vanderbilt.edu"
   staff: []          # e.g. - {name: "TA Name", role: "TA", email: "..."}
   office_hours: "By appointment, via email"
   description: >-
@@ -138,7 +138,7 @@ sessions:
           - {title: "Privacy as Contextual Integrity", authors: "Helen Nissenbaum", venue: "Washington Law Review, 2004", schema: commentary}
       - title: "Mental Health Tech"
         penn_slides: "3-17-mental-health.pdf"
-        guest: "Optional guest speaker — TODO"
+        guest: "Optional guest speaker — TBD"
         readings:
           - {title: "Experimental Evidence of Massive-Scale Emotional Contagion Through Social Networks", authors: "Adam D. I. Kramer, Jamie E. Guillory, Jeffrey T. Hancock", venue: "PNAS 2014", schema: commentary}
           - {title: "StudentLife: Assessing Mental Health, Academic Performance and Behavioral Trends of College Students using Smartphones", authors: "Rui Wang et al.", venue: "UbiComp 2014", schema: commentary}
@@ -270,7 +270,7 @@ sessions:
           - {title: "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification", authors: "Joy Buolamwini, Timnit Gebru", venue: "FAT* 2018", schema: commentary}
       - title: "Tech & Policy"
         penn_slides: "tech-policy.pdf"   # Penn posted after class; supply your own
-        guest: "Optional guest speaker — TODO"
+        guest: "Optional guest speaker — TBD"
         readings:
           - {title: "The Policy Knot: Re-integrating Policy, Practice and Design in CSCW Studies of Social Computing", authors: "Steven J. Jackson, Tarleton Gillespie, Sandy Payette", venue: "CSCW 2014", schema: commentary}
           - {title: "The Future of HCI-Policy Collaboration", authors: "Qian Yang et al.", venue: "CHI 2024", schema: commentary}
@@ -295,13 +295,13 @@ sessions:
     topics:
       - title: "Spatial Computing"
         penn_slides: "spatial-computing.pdf"   # Penn posted after class; supply your own
-        guest: "Optional guest speaker — TODO"
+        guest: "Optional guest speaker — TBD"
         readings:
           - {title: "A Brief Rant on the Future of Interaction Design", authors: "Bret Victor", venue: "2011", link: "https://worrydream.com/ABriefRantOnTheFutureOfInteractionDesign/", schema: commentary}
           - {title: "What is Spatial UX?", authors: "Violet Whitney", venue: "Spatial Pixel", link: "https://medium.spatialpixel.com/what-is-spatial-ux-dd10ba498bc5", schema: commentary}
       - title: "Usable Security"
         penn_slides: "usable-security.pdf"   # Penn posted after class; supply your own
-        guest: "Optional guest speaker — TODO"
+        guest: "Optional guest speaker — TBD"
         readings:
           - {title: "A Two-Decade Retrospective Analysis of a University's Vulnerability to Attacks Exploiting Reused Passwords", authors: "Alexandra Nisenoff et al.", venue: "USENIX Security 2023", schema: commentary}
           - {title: "Do Users' Perceptions of Password Security Match Reality?", authors: "Blase Ur et al.", venue: "CHI 2016", schema: commentary}
