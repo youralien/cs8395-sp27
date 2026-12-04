@@ -4,6 +4,8 @@ The course website and lecture-slide workflow, adapted from Penn's
 [CIS 7000: HCI Foundations & Frontiers](https://www.pennhci.com/cis7000-sp26/)
 (Andrew Head & Danaé Metaxa, Spring 2026) for **one 3-hour meeting per week, on Wednesdays**.
 
+**Live site:** https://youralien.github.io/cs8395-sp27/ (rebuilds automatically on every push to `main` that touches `course.yaml` or `site/`)
+
 ```
 course.yaml              ← the one file you edit: schedule, readings, policies, colors
 site/build.py            → site/public/  (index, schedule, commentary guidelines, calendar.ics)
@@ -73,8 +75,7 @@ make site      # or: python site/build.py
 make preview   # http://localhost:8000
 ```
 
-To publish: push this folder to a GitHub repo, then go to Settings → Pages → Source and choose
-**GitHub Actions**. `.github/workflows/pages.yml` rebuilds the site whenever `course.yaml` changes.
+Deployed from `youralien/cs8395-sp27` (Settings → Pages → Source: **GitHub Actions**). `.github/workflows/pages.yml` rebuilds the site whenever `course.yaml` changes.
 Reading links fall back to a Google Scholar search. Add `link:` to a reading once its PDF is on Brightspace.
 
 ## Slides: from Penn deck to a Vanderbilt 3-hour deck
